@@ -1,0 +1,2297 @@
+{
+  "name": "@baebecheck/clay-emoji",
+  "version": "1.0.0",
+  "baseUrl": "https://vibes.baebecheck.com/assets",
+  "license": "Baebecheck Clay Emoji Lite License v1.1",
+  "count": 168,
+  "categories": [
+    {
+      "key": "ui",
+      "ko": "UI 아이콘",
+      "en": "UI icons",
+      "count": 90
+    },
+    {
+      "key": "emotion",
+      "ko": "감정 · 표정",
+      "en": "Faces & hearts",
+      "count": 14
+    },
+    {
+      "key": "gesture",
+      "ko": "손짓 · 축하",
+      "en": "Hands & party",
+      "count": 14
+    },
+    {
+      "key": "life",
+      "ko": "생활 · 도구",
+      "en": "Everyday things",
+      "count": 36
+    },
+    {
+      "key": "nature",
+      "ko": "날씨 · 자연",
+      "en": "Weather & nature",
+      "count": 14
+    }
+  ],
+  "items": [
+    {
+      "id": "chevron-right",
+      "emoji": null,
+      "label_ko": "다음",
+      "label_en": "Chevron right",
+      "category": "ui",
+      "keywords": [
+        "다음",
+        "ChevronRight"
+      ],
+      "webp": "assets/webp/chevron-right.webp",
+      "png": "assets/png/chevron-right.png"
+    },
+    {
+      "id": "chevron-left",
+      "emoji": null,
+      "label_ko": "이전",
+      "label_en": "Chevron left",
+      "category": "ui",
+      "keywords": [
+        "이전",
+        "ChevronLeft"
+      ],
+      "webp": "assets/webp/chevron-left.webp",
+      "png": "assets/png/chevron-left.png"
+    },
+    {
+      "id": "chevron-down",
+      "emoji": null,
+      "label_ko": "펼치기",
+      "label_en": "Chevron down",
+      "category": "ui",
+      "keywords": [
+        "펼치기",
+        "ChevronDown"
+      ],
+      "webp": "assets/webp/chevron-down.webp",
+      "png": "assets/png/chevron-down.png"
+    },
+    {
+      "id": "chevron-up",
+      "emoji": null,
+      "label_ko": "접기",
+      "label_en": "Chevron up",
+      "category": "ui",
+      "keywords": [
+        "접기",
+        "ChevronUp"
+      ],
+      "webp": "assets/webp/chevron-up.webp",
+      "png": "assets/png/chevron-up.png"
+    },
+    {
+      "id": "arrow-left",
+      "emoji": "⬅",
+      "label_ko": "왼쪽",
+      "label_en": "Arrow left",
+      "category": "ui",
+      "keywords": [
+        "왼쪽",
+        "ArrowLeft",
+        "MoveLeft"
+      ],
+      "webp": "assets/webp/arrow-left.webp",
+      "png": "assets/png/arrow-left.png"
+    },
+    {
+      "id": "arrow-right",
+      "emoji": "➡",
+      "label_ko": "오른쪽",
+      "label_en": "Arrow right",
+      "category": "ui",
+      "keywords": [
+        "오른쪽",
+        "ArrowRight",
+        "MoveRight"
+      ],
+      "webp": "assets/webp/arrow-right.webp",
+      "png": "assets/png/arrow-right.png"
+    },
+    {
+      "id": "arrow-up",
+      "emoji": "⬆",
+      "label_ko": "위로",
+      "label_en": "Arrow up",
+      "category": "ui",
+      "keywords": [
+        "위로",
+        "ArrowUp"
+      ],
+      "webp": "assets/webp/arrow-up.webp",
+      "png": "assets/png/arrow-up.png"
+    },
+    {
+      "id": "arrow-down",
+      "emoji": "⬇",
+      "label_ko": "아래로",
+      "label_en": "Arrow down",
+      "category": "ui",
+      "keywords": [
+        "아래로",
+        "ArrowDown"
+      ],
+      "webp": "assets/webp/arrow-down.webp",
+      "png": "assets/png/arrow-down.png"
+    },
+    {
+      "id": "close",
+      "emoji": "❌",
+      "label_ko": "닫기",
+      "label_en": "Close",
+      "category": "ui",
+      "keywords": [
+        "닫기",
+        "X",
+        "XCircle"
+      ],
+      "webp": "assets/webp/close.webp",
+      "png": "assets/png/close.png"
+    },
+    {
+      "id": "search",
+      "emoji": "🔍",
+      "label_ko": "검색",
+      "label_en": "Search",
+      "category": "ui",
+      "keywords": [
+        "검색",
+        "Search"
+      ],
+      "webp": "assets/webp/search.webp",
+      "png": "assets/png/search.png"
+    },
+    {
+      "id": "external-link",
+      "emoji": null,
+      "label_ko": "새 창에서 열기",
+      "label_en": "External link",
+      "category": "ui",
+      "keywords": [
+        "새 창에서 열기",
+        "ExternalLink"
+      ],
+      "webp": "assets/webp/external-link.webp",
+      "png": "assets/png/external-link.png"
+    },
+    {
+      "id": "send",
+      "emoji": null,
+      "label_ko": "보내기",
+      "label_en": "Send",
+      "category": "ui",
+      "keywords": [
+        "보내기",
+        "Send"
+      ],
+      "webp": "assets/webp/send.webp",
+      "png": "assets/png/send.png"
+    },
+    {
+      "id": "minus",
+      "emoji": "➖",
+      "label_ko": "빼기",
+      "label_en": "Minus",
+      "category": "ui",
+      "keywords": [
+        "빼기",
+        "Minus"
+      ],
+      "webp": "assets/webp/minus.webp",
+      "png": "assets/png/minus.png"
+    },
+    {
+      "id": "plus-quick",
+      "emoji": "➕",
+      "label_ko": "추가",
+      "label_en": "Plus",
+      "category": "ui",
+      "keywords": [
+        "추가",
+        "Plus",
+        "PlusCircle",
+        "PlusSquare"
+      ],
+      "webp": "assets/webp/plus-quick.webp",
+      "png": "assets/png/plus-quick.png"
+    },
+    {
+      "id": "upload",
+      "emoji": "📤",
+      "label_ko": "업로드",
+      "label_en": "Upload",
+      "category": "ui",
+      "keywords": [
+        "업로드",
+        "Upload"
+      ],
+      "webp": "assets/webp/upload.webp",
+      "png": "assets/png/upload.png"
+    },
+    {
+      "id": "download",
+      "emoji": "📥",
+      "label_ko": "다운로드",
+      "label_en": "Download",
+      "category": "ui",
+      "keywords": [
+        "다운로드",
+        "Download",
+        "DownloadCloud"
+      ],
+      "webp": "assets/webp/download.webp",
+      "png": "assets/png/download.png"
+    },
+    {
+      "id": "sort",
+      "emoji": null,
+      "label_ko": "정렬",
+      "label_en": "Sort",
+      "category": "ui",
+      "keywords": [
+        "정렬",
+        "ArrowUpDown",
+        "ChevronsUpDown"
+      ],
+      "webp": "assets/webp/sort.webp",
+      "png": "assets/png/sort.png"
+    },
+    {
+      "id": "copy",
+      "emoji": null,
+      "label_ko": "복사",
+      "label_en": "Copy",
+      "category": "ui",
+      "keywords": [
+        "복사",
+        "Copy",
+        "Files"
+      ],
+      "webp": "assets/webp/copy.webp",
+      "png": "assets/png/copy.png"
+    },
+    {
+      "id": "share",
+      "emoji": null,
+      "label_ko": "공유",
+      "label_en": "Share",
+      "category": "ui",
+      "keywords": [
+        "공유",
+        "Share",
+        "Share2"
+      ],
+      "webp": "assets/webp/share.webp",
+      "png": "assets/png/share.png"
+    },
+    {
+      "id": "filter",
+      "emoji": null,
+      "label_ko": "필터",
+      "label_en": "Filter",
+      "category": "ui",
+      "keywords": [
+        "필터",
+        "Filter"
+      ],
+      "webp": "assets/webp/filter.webp",
+      "png": "assets/png/filter.png"
+    },
+    {
+      "id": "sliders",
+      "emoji": null,
+      "label_ko": "세부 설정",
+      "label_en": "Sliders",
+      "category": "ui",
+      "keywords": [
+        "세부 설정",
+        "SlidersHorizontal"
+      ],
+      "webp": "assets/webp/sliders.webp",
+      "png": "assets/png/sliders.png"
+    },
+    {
+      "id": "save",
+      "emoji": "💾",
+      "label_ko": "저장",
+      "label_en": "Save",
+      "category": "ui",
+      "keywords": [
+        "저장",
+        "Save"
+      ],
+      "webp": "assets/webp/save.webp",
+      "png": "assets/png/save.png"
+    },
+    {
+      "id": "pencil",
+      "emoji": "✏",
+      "label_ko": "편집",
+      "label_en": "Pencil",
+      "category": "ui",
+      "keywords": [
+        "편집",
+        "Pencil",
+        "Edit",
+        "Edit2",
+        "Edit3",
+        "FileEdit",
+        "PencilLine",
+        "PenLine"
+      ],
+      "webp": "assets/webp/pencil.webp",
+      "png": "assets/png/pencil.png"
+    },
+    {
+      "id": "trash",
+      "emoji": "🗑",
+      "label_ko": "휴지통",
+      "label_en": "Trash",
+      "category": "ui",
+      "keywords": [
+        "휴지통",
+        "Trash",
+        "Trash2"
+      ],
+      "webp": "assets/webp/trash.webp",
+      "png": "assets/png/trash.png"
+    },
+    {
+      "id": "refresh",
+      "emoji": "🔄",
+      "label_ko": "새로고침",
+      "label_en": "Refresh",
+      "category": "ui",
+      "keywords": [
+        "새로고침",
+        "RefreshCw",
+        "RefreshCcw",
+        "RotateCw",
+        "RotateCcw"
+      ],
+      "webp": "assets/webp/refresh.webp",
+      "png": "assets/png/refresh.png"
+    },
+    {
+      "id": "shuffle",
+      "emoji": "🔀",
+      "label_ko": "섞기",
+      "label_en": "Shuffle",
+      "category": "ui",
+      "keywords": [
+        "섞기",
+        "Shuffle"
+      ],
+      "webp": "assets/webp/shuffle.webp",
+      "png": "assets/png/shuffle.png"
+    },
+    {
+      "id": "link",
+      "emoji": "🔗",
+      "label_ko": "링크",
+      "label_en": "Link",
+      "category": "ui",
+      "keywords": [
+        "링크",
+        "Link",
+        "Link2"
+      ],
+      "webp": "assets/webp/link.webp",
+      "png": "assets/png/link.png"
+    },
+    {
+      "id": "lock",
+      "emoji": "🔒",
+      "label_ko": "잠금",
+      "label_en": "Lock",
+      "category": "ui",
+      "keywords": [
+        "잠금",
+        "Lock"
+      ],
+      "webp": "assets/webp/lock.webp",
+      "png": "assets/png/lock.png"
+    },
+    {
+      "id": "eye",
+      "emoji": "👁",
+      "label_ko": "보기",
+      "label_en": "Eye",
+      "category": "ui",
+      "keywords": [
+        "보기",
+        "Eye"
+      ],
+      "webp": "assets/webp/eye.webp",
+      "png": "assets/png/eye.png"
+    },
+    {
+      "id": "eye-off",
+      "emoji": null,
+      "label_ko": "숨기기",
+      "label_en": "Eye off",
+      "category": "ui",
+      "keywords": [
+        "숨기기",
+        "EyeOff"
+      ],
+      "webp": "assets/webp/eye-off.webp",
+      "png": "assets/png/eye-off.png"
+    },
+    {
+      "id": "login",
+      "emoji": null,
+      "label_ko": "로그인",
+      "label_en": "Login",
+      "category": "ui",
+      "keywords": [
+        "로그인",
+        "LogIn"
+      ],
+      "webp": "assets/webp/login.webp",
+      "png": "assets/png/login.png"
+    },
+    {
+      "id": "gear",
+      "emoji": "⚙",
+      "label_ko": "설정",
+      "label_en": "Gear",
+      "category": "ui",
+      "keywords": [
+        "설정",
+        "Settings",
+        "Settings2",
+        "Cog"
+      ],
+      "webp": "assets/webp/gear.webp",
+      "png": "assets/png/gear.png"
+    },
+    {
+      "id": "info",
+      "emoji": "ℹ",
+      "label_ko": "정보",
+      "label_en": "Info",
+      "category": "ui",
+      "keywords": [
+        "정보",
+        "Info"
+      ],
+      "webp": "assets/webp/info.webp",
+      "png": "assets/png/info.png"
+    },
+    {
+      "id": "question",
+      "emoji": "❓",
+      "label_ko": "도움말",
+      "label_en": "Question",
+      "category": "ui",
+      "keywords": [
+        "도움말",
+        "MessageCircleQuestion",
+        "HelpCircle"
+      ],
+      "webp": "assets/webp/question.webp",
+      "png": "assets/png/question.png"
+    },
+    {
+      "id": "alert-triangle",
+      "emoji": "⚠",
+      "label_ko": "주의",
+      "label_en": "Alert triangle",
+      "category": "ui",
+      "keywords": [
+        "주의",
+        "AlertTriangle",
+        "AlertCircle",
+        "AlertOctagon",
+        "CircleAlert",
+        "TriangleAlert"
+      ],
+      "webp": "assets/webp/alert-triangle.webp",
+      "png": "assets/png/alert-triangle.png"
+    },
+    {
+      "id": "bell",
+      "emoji": "🔔",
+      "label_ko": "알림",
+      "label_en": "Bell",
+      "category": "ui",
+      "keywords": [
+        "알림",
+        "Bell",
+        "BellRing"
+      ],
+      "webp": "assets/webp/bell.webp",
+      "png": "assets/png/bell.png"
+    },
+    {
+      "id": "home",
+      "emoji": "🏠",
+      "label_ko": "집",
+      "label_en": "Home",
+      "category": "ui",
+      "keywords": [
+        "집",
+        "Home",
+        "House"
+      ],
+      "webp": "assets/webp/home.webp",
+      "png": "assets/png/home.png"
+    },
+    {
+      "id": "user",
+      "emoji": "👤",
+      "label_ko": "사용자",
+      "label_en": "User",
+      "category": "ui",
+      "keywords": [
+        "사용자",
+        "User",
+        "UserCircle",
+        "Users",
+        "UserRound",
+        "UserCircle2"
+      ],
+      "webp": "assets/webp/user.webp",
+      "png": "assets/png/user.png"
+    },
+    {
+      "id": "users-round",
+      "emoji": null,
+      "label_ko": "사람들",
+      "label_en": "Users round",
+      "category": "ui",
+      "keywords": [
+        "가족",
+        "사람들",
+        "UsersRound"
+      ],
+      "webp": "assets/webp/users-round.webp",
+      "png": "assets/png/users-round.png"
+    },
+    {
+      "id": "user-add",
+      "emoji": null,
+      "label_ko": "사용자 추가",
+      "label_en": "User add",
+      "category": "ui",
+      "keywords": [
+        "사용자 추가",
+        "UserPlus"
+      ],
+      "webp": "assets/webp/user-add.webp",
+      "png": "assets/png/user-add.png"
+    },
+    {
+      "id": "user-check",
+      "emoji": null,
+      "label_ko": "사용자 확인",
+      "label_en": "User check",
+      "category": "ui",
+      "keywords": [
+        "사용자 확인",
+        "UserCheck"
+      ],
+      "webp": "assets/webp/user-check.webp",
+      "png": "assets/png/user-check.png"
+    },
+    {
+      "id": "user-remove",
+      "emoji": null,
+      "label_ko": "사용자 제외",
+      "label_en": "User remove",
+      "category": "ui",
+      "keywords": [
+        "사용자 제외",
+        "UserX"
+      ],
+      "webp": "assets/webp/user-remove.webp",
+      "png": "assets/png/user-remove.png"
+    },
+    {
+      "id": "at-sign",
+      "emoji": null,
+      "label_ko": "이메일 주소",
+      "label_en": "At sign",
+      "category": "ui",
+      "keywords": [
+        "이메일 주소",
+        "AtSign"
+      ],
+      "webp": "assets/webp/at-sign.webp",
+      "png": "assets/png/at-sign.png"
+    },
+    {
+      "id": "mail",
+      "emoji": "✉",
+      "label_ko": "이메일",
+      "label_en": "Mail",
+      "category": "ui",
+      "keywords": [
+        "이메일",
+        "Mail"
+      ],
+      "webp": "assets/webp/mail.webp",
+      "png": "assets/png/mail.png"
+    },
+    {
+      "id": "calendar",
+      "emoji": "📅",
+      "label_ko": "달력",
+      "label_en": "Calendar",
+      "category": "ui",
+      "keywords": [
+        "달력",
+        "Calendar",
+        "CalendarDays",
+        "CalendarClock",
+        "CalendarCheck",
+        "CalendarRange",
+        "CalendarIcon"
+      ],
+      "webp": "assets/webp/calendar.webp",
+      "png": "assets/png/calendar.png"
+    },
+    {
+      "id": "calendar-add",
+      "emoji": null,
+      "label_ko": "일정 추가",
+      "label_en": "Calendar add",
+      "category": "ui",
+      "keywords": [
+        "일정 추가",
+        "CalendarPlus"
+      ],
+      "webp": "assets/webp/calendar-add.webp",
+      "png": "assets/png/calendar-add.png"
+    },
+    {
+      "id": "calendar-off",
+      "emoji": null,
+      "label_ko": "일정 없음",
+      "label_en": "Calendar off",
+      "category": "ui",
+      "keywords": [
+        "일정 없음",
+        "CalendarOff",
+        "CalendarX"
+      ],
+      "webp": "assets/webp/calendar-off.webp",
+      "png": "assets/png/calendar-off.png"
+    },
+    {
+      "id": "clipboard-list",
+      "emoji": "📋",
+      "label_ko": "체크리스트",
+      "label_en": "Clipboard list",
+      "category": "ui",
+      "keywords": [
+        "체크리스트",
+        "ClipboardList",
+        "ClipboardCheck",
+        "ListChecks",
+        "List",
+        "ListTodo"
+      ],
+      "webp": "assets/webp/clipboard-list.webp",
+      "png": "assets/png/clipboard-list.png"
+    },
+    {
+      "id": "file-text",
+      "emoji": "📄",
+      "label_ko": "문서",
+      "label_en": "File text",
+      "category": "ui",
+      "keywords": [
+        "문서",
+        "FileText",
+        "File",
+        "FileType"
+      ],
+      "webp": "assets/webp/file-text.webp",
+      "png": "assets/png/file-text.png"
+    },
+    {
+      "id": "file-check",
+      "emoji": null,
+      "label_ko": "문서 확인",
+      "label_en": "File check",
+      "category": "ui",
+      "keywords": [
+        "문서 확인",
+        "FileCheck"
+      ],
+      "webp": "assets/webp/file-check.webp",
+      "png": "assets/png/file-check.png"
+    },
+    {
+      "id": "image",
+      "emoji": "🖼",
+      "label_ko": "사진",
+      "label_en": "Image",
+      "category": "ui",
+      "keywords": [
+        "사진",
+        "Image"
+      ],
+      "webp": "assets/webp/image.webp",
+      "png": "assets/png/image.png"
+    },
+    {
+      "id": "image-add",
+      "emoji": null,
+      "label_ko": "사진 추가",
+      "label_en": "Image add",
+      "category": "ui",
+      "keywords": [
+        "사진 추가",
+        "ImagePlus"
+      ],
+      "webp": "assets/webp/image-add.webp",
+      "png": "assets/png/image-add.png"
+    },
+    {
+      "id": "image-download",
+      "emoji": null,
+      "label_ko": "사진 다운로드",
+      "label_en": "Image download",
+      "category": "ui",
+      "keywords": [
+        "사진 다운로드",
+        "ImageDown"
+      ],
+      "webp": "assets/webp/image-download.webp",
+      "png": "assets/png/image-download.png"
+    },
+    {
+      "id": "video",
+      "emoji": "📹",
+      "label_ko": "동영상",
+      "label_en": "Video",
+      "category": "ui",
+      "keywords": [
+        "동영상",
+        "Video"
+      ],
+      "webp": "assets/webp/video.webp",
+      "png": "assets/png/video.png"
+    },
+    {
+      "id": "play-active",
+      "emoji": "▶",
+      "label_ko": "재생",
+      "label_en": "Play",
+      "category": "ui",
+      "keywords": [
+        "재생",
+        "Play",
+        "PlayCircle"
+      ],
+      "webp": "assets/webp/play-active.webp",
+      "png": "assets/png/play-active.png"
+    },
+    {
+      "id": "pause",
+      "emoji": "⏸",
+      "label_ko": "일시정지",
+      "label_en": "Pause",
+      "category": "ui",
+      "keywords": [
+        "일시정지",
+        "Pause",
+        "PauseCircle"
+      ],
+      "webp": "assets/webp/pause.webp",
+      "png": "assets/png/pause.png"
+    },
+    {
+      "id": "stop",
+      "emoji": "⏹",
+      "label_ko": "중지",
+      "label_en": "Stop",
+      "category": "ui",
+      "keywords": [
+        "중지",
+        "Stop"
+      ],
+      "webp": "assets/webp/stop.webp",
+      "png": "assets/png/stop.png"
+    },
+    {
+      "id": "bar-chart",
+      "emoji": "📊",
+      "label_ko": "통계",
+      "label_en": "Bar chart",
+      "category": "ui",
+      "keywords": [
+        "통계",
+        "BarChart3"
+      ],
+      "webp": "assets/webp/bar-chart.webp",
+      "png": "assets/png/bar-chart.png"
+    },
+    {
+      "id": "pie-chart",
+      "emoji": null,
+      "label_ko": "분포 통계",
+      "label_en": "Pie chart",
+      "category": "ui",
+      "keywords": [
+        "분포 통계",
+        "PieChart"
+      ],
+      "webp": "assets/webp/pie-chart.webp",
+      "png": "assets/png/pie-chart.png"
+    },
+    {
+      "id": "trending-down",
+      "emoji": "📉",
+      "label_ko": "감소",
+      "label_en": "Trending down",
+      "category": "ui",
+      "keywords": [
+        "감소",
+        "TrendingDown"
+      ],
+      "webp": "assets/webp/trending-down.webp",
+      "png": "assets/png/trending-down.png"
+    },
+    {
+      "id": "percent",
+      "emoji": null,
+      "label_ko": "비율",
+      "label_en": "Percent",
+      "category": "ui",
+      "keywords": [
+        "비율",
+        "Percent"
+      ],
+      "webp": "assets/webp/percent.webp",
+      "png": "assets/png/percent.png"
+    },
+    {
+      "id": "table",
+      "emoji": null,
+      "label_ko": "표",
+      "label_en": "Table",
+      "category": "ui",
+      "keywords": [
+        "표",
+        "Table",
+        "Table2"
+      ],
+      "webp": "assets/webp/table.webp",
+      "png": "assets/png/table.png"
+    },
+    {
+      "id": "layout-grid",
+      "emoji": null,
+      "label_ko": "격자 보기",
+      "label_en": "Layout grid",
+      "category": "ui",
+      "keywords": [
+        "격자 보기",
+        "LayoutGrid"
+      ],
+      "webp": "assets/webp/layout-grid.webp",
+      "png": "assets/png/layout-grid.png"
+    },
+    {
+      "id": "layers",
+      "emoji": null,
+      "label_ko": "레이어",
+      "label_en": "Layers",
+      "category": "ui",
+      "keywords": [
+        "레이어",
+        "Layers"
+      ],
+      "webp": "assets/webp/layers.webp",
+      "png": "assets/png/layers.png"
+    },
+    {
+      "id": "panel-left",
+      "emoji": null,
+      "label_ko": "사이드바",
+      "label_en": "Panel left",
+      "category": "ui",
+      "keywords": [
+        "사이드바",
+        "PanelLeft"
+      ],
+      "webp": "assets/webp/panel-left.webp",
+      "png": "assets/png/panel-left.png"
+    },
+    {
+      "id": "grip-vertical",
+      "emoji": null,
+      "label_ko": "순서 이동",
+      "label_en": "Grip vertical",
+      "category": "ui",
+      "keywords": [
+        "순서 이동",
+        "GripVertical"
+      ],
+      "webp": "assets/webp/grip-vertical.webp",
+      "png": "assets/png/grip-vertical.png"
+    },
+    {
+      "id": "bookmark",
+      "emoji": "🔖",
+      "label_ko": "북마크",
+      "label_en": "Bookmark",
+      "category": "ui",
+      "keywords": [
+        "북마크",
+        "Bookmark"
+      ],
+      "webp": "assets/webp/bookmark.webp",
+      "png": "assets/png/bookmark.png"
+    },
+    {
+      "id": "bookmark-add",
+      "emoji": null,
+      "label_ko": "북마크 추가",
+      "label_en": "Bookmark add",
+      "category": "ui",
+      "keywords": [
+        "북마크 추가",
+        "BookmarkPlus"
+      ],
+      "webp": "assets/webp/bookmark-add.webp",
+      "png": "assets/png/bookmark-add.png"
+    },
+    {
+      "id": "bookmark-outline",
+      "emoji": null,
+      "label_ko": "선택 안 한 북마크",
+      "label_en": "Bookmark outline",
+      "category": "ui",
+      "keywords": [
+        "선택 안 한 북마크",
+        "BookmarkOutline"
+      ],
+      "webp": "assets/webp/bookmark-outline.webp",
+      "png": "assets/png/bookmark-outline.png"
+    },
+    {
+      "id": "heart-outline",
+      "emoji": null,
+      "label_ko": "선택 안 한 하트",
+      "label_en": "Heart outline",
+      "category": "ui",
+      "keywords": [
+        "선택 안 한 하트",
+        "HeartOutline"
+      ],
+      "webp": "assets/webp/heart-outline.webp",
+      "png": "assets/png/heart-outline.png"
+    },
+    {
+      "id": "star-outline",
+      "emoji": null,
+      "label_ko": "선택 안 한 별",
+      "label_en": "Star outline",
+      "category": "ui",
+      "keywords": [
+        "선택 안 한 별",
+        "StarOutline"
+      ],
+      "webp": "assets/webp/star-outline.webp",
+      "png": "assets/png/star-outline.png"
+    },
+    {
+      "id": "check-mark",
+      "emoji": "✔",
+      "label_ko": "확인",
+      "label_en": "Check mark",
+      "category": "ui",
+      "keywords": [
+        "확인",
+        "Check"
+      ],
+      "webp": "assets/webp/check-mark.webp",
+      "png": "assets/png/check-mark.png"
+    },
+    {
+      "id": "double-check",
+      "emoji": null,
+      "label_ko": "모두 확인",
+      "label_en": "Double check",
+      "category": "ui",
+      "keywords": [
+        "모두 확인",
+        "CheckCheck"
+      ],
+      "webp": "assets/webp/double-check.webp",
+      "png": "assets/png/double-check.png"
+    },
+    {
+      "id": "check-done",
+      "emoji": "✅",
+      "label_ko": "완료",
+      "label_en": "Done",
+      "category": "ui",
+      "keywords": [
+        "완료",
+        "CheckDone",
+        "CheckCircle",
+        "CheckCircle2",
+        "BadgeCheck",
+        "CircleCheckBig",
+        "CheckSquare"
+      ],
+      "webp": "assets/webp/check-done.webp",
+      "png": "assets/png/check-done.png"
+    },
+    {
+      "id": "circle-outline",
+      "emoji": null,
+      "label_ko": "선택 안 됨",
+      "label_en": "Circle outline",
+      "category": "ui",
+      "keywords": [
+        "선택 안 됨",
+        "Circle"
+      ],
+      "webp": "assets/webp/circle-outline.webp",
+      "png": "assets/png/circle-outline.png"
+    },
+    {
+      "id": "square-outline",
+      "emoji": null,
+      "label_ko": "네모",
+      "label_en": "Square outline",
+      "category": "ui",
+      "keywords": [
+        "네모",
+        "Square"
+      ],
+      "webp": "assets/webp/square-outline.webp",
+      "png": "assets/png/square-outline.png"
+    },
+    {
+      "id": "radio-selected",
+      "emoji": null,
+      "label_ko": "선택됨",
+      "label_en": "Radio selected",
+      "category": "ui",
+      "keywords": [
+        "선택됨",
+        "CircleDot"
+      ],
+      "webp": "assets/webp/radio-selected.webp",
+      "png": "assets/png/radio-selected.png"
+    },
+    {
+      "id": "dot",
+      "emoji": null,
+      "label_ko": "점",
+      "label_en": "Dot",
+      "category": "ui",
+      "keywords": [
+        "점",
+        "Dot"
+      ],
+      "webp": "assets/webp/dot.webp",
+      "png": "assets/png/dot.png"
+    },
+    {
+      "id": "loading",
+      "emoji": null,
+      "label_ko": "불러오는 중",
+      "label_en": "Loading",
+      "category": "ui",
+      "keywords": [
+        "불러오는 중",
+        "Loader2"
+      ],
+      "webp": "assets/webp/loading.webp",
+      "png": "assets/png/loading.png"
+    },
+    {
+      "id": "pushpin",
+      "emoji": "📌",
+      "label_ko": "고정",
+      "label_en": "Pushpin",
+      "category": "ui",
+      "keywords": [
+        "고정",
+        "Pin"
+      ],
+      "webp": "assets/webp/pushpin.webp",
+      "png": "assets/png/pushpin.png"
+    },
+    {
+      "id": "map-pin",
+      "emoji": "📍",
+      "label_ko": "위치",
+      "label_en": "Map pin",
+      "category": "ui",
+      "keywords": [
+        "위치",
+        "MapPin",
+        "MapPinned"
+      ],
+      "webp": "assets/webp/map-pin.webp",
+      "png": "assets/png/map-pin.png"
+    },
+    {
+      "id": "map-pin-off",
+      "emoji": null,
+      "label_ko": "위치 숨김",
+      "label_en": "Map pin off",
+      "category": "ui",
+      "keywords": [
+        "위치 숨김",
+        "MapPinOff"
+      ],
+      "webp": "assets/webp/map-pin-off.webp",
+      "png": "assets/png/map-pin-off.png"
+    },
+    {
+      "id": "locate",
+      "emoji": null,
+      "label_ko": "현재 위치",
+      "label_en": "Locate",
+      "category": "ui",
+      "keywords": [
+        "현재 위치",
+        "LocateFixed"
+      ],
+      "webp": "assets/webp/locate.webp",
+      "png": "assets/png/locate.png"
+    },
+    {
+      "id": "navigation",
+      "emoji": null,
+      "label_ko": "길 안내",
+      "label_en": "Navigation",
+      "category": "ui",
+      "keywords": [
+        "길 안내",
+        "Navigation"
+      ],
+      "webp": "assets/webp/navigation.webp",
+      "png": "assets/png/navigation.png"
+    },
+    {
+      "id": "shield",
+      "emoji": "🛡",
+      "label_ko": "보호",
+      "label_en": "Shield",
+      "category": "ui",
+      "keywords": [
+        "보호",
+        "Shield"
+      ],
+      "webp": "assets/webp/shield.webp",
+      "png": "assets/png/shield.png"
+    },
+    {
+      "id": "shield-check",
+      "emoji": null,
+      "label_ko": "보호 확인",
+      "label_en": "Shield check",
+      "category": "ui",
+      "keywords": [
+        "보호 확인",
+        "ShieldCheck"
+      ],
+      "webp": "assets/webp/shield-check.webp",
+      "png": "assets/png/shield-check.png"
+    },
+    {
+      "id": "wifi",
+      "emoji": "🛜",
+      "label_ko": "와이파이",
+      "label_en": "Wifi",
+      "category": "ui",
+      "keywords": [
+        "와이파이",
+        "Wifi"
+      ],
+      "webp": "assets/webp/wifi.webp",
+      "png": "assets/png/wifi.png"
+    },
+    {
+      "id": "wifi-off",
+      "emoji": null,
+      "label_ko": "오프라인",
+      "label_en": "Wifi off",
+      "category": "ui",
+      "keywords": [
+        "오프라인",
+        "WifiOff"
+      ],
+      "webp": "assets/webp/wifi-off.webp",
+      "png": "assets/png/wifi-off.png"
+    },
+    {
+      "id": "cloud-off",
+      "emoji": null,
+      "label_ko": "연결 끊김",
+      "label_en": "Cloud off",
+      "category": "ui",
+      "keywords": [
+        "연결 끊김",
+        "CloudOff"
+      ],
+      "webp": "assets/webp/cloud-off.webp",
+      "png": "assets/png/cloud-off.png"
+    },
+    {
+      "id": "smartphone",
+      "emoji": "📱",
+      "label_ko": "휴대폰",
+      "label_en": "Smartphone",
+      "category": "ui",
+      "keywords": [
+        "휴대폰",
+        "Smartphone"
+      ],
+      "webp": "assets/webp/smartphone.webp",
+      "png": "assets/png/smartphone.png"
+    },
+    {
+      "id": "smile",
+      "emoji": "🙂",
+      "label_ko": "미소",
+      "label_en": "Smile",
+      "category": "emotion",
+      "keywords": [
+        "미소",
+        "Smile"
+      ],
+      "webp": "assets/webp/smile.webp",
+      "png": "assets/png/smile.png"
+    },
+    {
+      "id": "warm-smile",
+      "emoji": "😊",
+      "label_ko": "환한 미소",
+      "label_en": "Warm smile",
+      "category": "emotion",
+      "keywords": [
+        "환한 미소",
+        "WarmSmile"
+      ],
+      "webp": "assets/webp/warm-smile.webp",
+      "png": "assets/png/warm-smile.png"
+    },
+    {
+      "id": "grinning-face",
+      "emoji": "😄",
+      "label_ko": "활짝 웃어요",
+      "label_en": "Grinning face",
+      "category": "emotion",
+      "keywords": [
+        "활짝 웃어요",
+        "GrinningFace"
+      ],
+      "webp": "assets/webp/grinning-face.webp",
+      "png": "assets/png/grinning-face.png"
+    },
+    {
+      "id": "joy-face",
+      "emoji": "😂",
+      "label_ko": "웃음 눈물",
+      "label_en": "Joy face",
+      "category": "emotion",
+      "keywords": [
+        "웃음 눈물",
+        "JoyFace"
+      ],
+      "webp": "assets/webp/joy-face.webp",
+      "png": "assets/png/joy-face.png"
+    },
+    {
+      "id": "heart-eyes",
+      "emoji": "😍",
+      "label_ko": "반했어요",
+      "label_en": "Heart eyes",
+      "category": "emotion",
+      "keywords": [
+        "반했어요",
+        "HeartEyes"
+      ],
+      "webp": "assets/webp/heart-eyes.webp",
+      "png": "assets/png/heart-eyes.png"
+    },
+    {
+      "id": "thinking-face",
+      "emoji": "🤔",
+      "label_ko": "생각 중",
+      "label_en": "Thinking face",
+      "category": "emotion",
+      "keywords": [
+        "생각 중",
+        "ThinkingFace"
+      ],
+      "webp": "assets/webp/thinking-face.webp",
+      "png": "assets/png/thinking-face.png"
+    },
+    {
+      "id": "sunglasses-face",
+      "emoji": "😎",
+      "label_ko": "멋져요",
+      "label_en": "Sunglasses face",
+      "category": "emotion",
+      "keywords": [
+        "멋져요",
+        "SunglassesFace"
+      ],
+      "webp": "assets/webp/sunglasses-face.webp",
+      "png": "assets/png/sunglasses-face.png"
+    },
+    {
+      "id": "partying-face",
+      "emoji": "🥳",
+      "label_ko": "축하해요",
+      "label_en": "Partying face",
+      "category": "emotion",
+      "keywords": [
+        "축하해요",
+        "PartyingFace"
+      ],
+      "webp": "assets/webp/partying-face.webp",
+      "png": "assets/png/partying-face.png"
+    },
+    {
+      "id": "hugging-face",
+      "emoji": "🤗",
+      "label_ko": "안아줄게요",
+      "label_en": "Hugging face",
+      "category": "emotion",
+      "keywords": [
+        "안아줄게요",
+        "HuggingFace"
+      ],
+      "webp": "assets/webp/hugging-face.webp",
+      "png": "assets/png/hugging-face.png"
+    },
+    {
+      "id": "heart",
+      "emoji": "❤",
+      "label_ko": "하트",
+      "label_en": "Heart",
+      "category": "emotion",
+      "keywords": [
+        "하트",
+        "Heart"
+      ],
+      "webp": "assets/webp/heart.webp",
+      "png": "assets/png/heart.png"
+    },
+    {
+      "id": "two-hearts",
+      "emoji": "💕",
+      "label_ko": "두근두근",
+      "label_en": "Two hearts",
+      "category": "emotion",
+      "keywords": [
+        "두근두근",
+        "TwoHearts"
+      ],
+      "webp": "assets/webp/two-hearts.webp",
+      "png": "assets/png/two-hearts.png"
+    },
+    {
+      "id": "yellow-heart",
+      "emoji": "💛",
+      "label_ko": "노란 하트",
+      "label_en": "Yellow heart",
+      "category": "emotion",
+      "keywords": [
+        "노란 하트",
+        "YellowHeart"
+      ],
+      "webp": "assets/webp/yellow-heart.webp",
+      "png": "assets/png/yellow-heart.png"
+    },
+    {
+      "id": "blue-heart",
+      "emoji": "💙",
+      "label_ko": "파란 하트",
+      "label_en": "Blue heart",
+      "category": "emotion",
+      "keywords": [
+        "파란 하트",
+        "BlueHeart"
+      ],
+      "webp": "assets/webp/blue-heart.webp",
+      "png": "assets/png/blue-heart.png"
+    },
+    {
+      "id": "pink-heart",
+      "emoji": "🩷",
+      "label_ko": "분홍 하트",
+      "label_en": "Pink heart",
+      "category": "emotion",
+      "keywords": [
+        "분홍 하트",
+        "PinkHeart"
+      ],
+      "webp": "assets/webp/pink-heart.webp",
+      "png": "assets/png/pink-heart.png"
+    },
+    {
+      "id": "waving-hand",
+      "emoji": "👋",
+      "label_ko": "안녕",
+      "label_en": "Waving hand",
+      "category": "gesture",
+      "keywords": [
+        "안녕",
+        "WavingHand"
+      ],
+      "webp": "assets/webp/waving-hand.webp",
+      "png": "assets/png/waving-hand.png"
+    },
+    {
+      "id": "thumbs-up",
+      "emoji": "👍",
+      "label_ko": "좋아요",
+      "label_en": "Thumbs up",
+      "category": "gesture",
+      "keywords": [
+        "좋아요",
+        "ThumbsUp"
+      ],
+      "webp": "assets/webp/thumbs-up.webp",
+      "png": "assets/png/thumbs-up.png"
+    },
+    {
+      "id": "clapping-hands",
+      "emoji": "👏",
+      "label_ko": "짝짝짝",
+      "label_en": "Clapping hands",
+      "category": "gesture",
+      "keywords": [
+        "짝짝짝",
+        "ClappingHands"
+      ],
+      "webp": "assets/webp/clapping-hands.webp",
+      "png": "assets/png/clapping-hands.png"
+    },
+    {
+      "id": "folded-hands",
+      "emoji": "🙏",
+      "label_ko": "감사해요",
+      "label_en": "Folded hands",
+      "category": "gesture",
+      "keywords": [
+        "감사해요",
+        "FoldedHands"
+      ],
+      "webp": "assets/webp/folded-hands.webp",
+      "png": "assets/png/folded-hands.png"
+    },
+    {
+      "id": "heart-hands",
+      "emoji": "🫶",
+      "label_ko": "응원",
+      "label_en": "Heart hands",
+      "category": "gesture",
+      "keywords": [
+        "응원",
+        "HeartHandshake"
+      ],
+      "webp": "assets/webp/heart-hands.webp",
+      "png": "assets/png/heart-hands.png"
+    },
+    {
+      "id": "handshake",
+      "emoji": "🤝",
+      "label_ko": "악수",
+      "label_en": "Handshake",
+      "category": "gesture",
+      "keywords": [
+        "악수",
+        "Handshake"
+      ],
+      "webp": "assets/webp/handshake.webp",
+      "png": "assets/png/handshake.png"
+    },
+    {
+      "id": "party",
+      "emoji": "🎉",
+      "label_ko": "축하",
+      "label_en": "Party",
+      "category": "gesture",
+      "keywords": [
+        "축하",
+        "PartyPopper"
+      ],
+      "webp": "assets/webp/party.webp",
+      "png": "assets/png/party.png"
+    },
+    {
+      "id": "confetti",
+      "emoji": "🎊",
+      "label_ko": "축하 꽃가루",
+      "label_en": "Confetti",
+      "category": "gesture",
+      "keywords": [
+        "축하 꽃가루",
+        "Confetti"
+      ],
+      "webp": "assets/webp/confetti.webp",
+      "png": "assets/png/confetti.png"
+    },
+    {
+      "id": "balloon",
+      "emoji": "🎈",
+      "label_ko": "풍선",
+      "label_en": "Balloon",
+      "category": "gesture",
+      "keywords": [
+        "풍선",
+        "Balloon"
+      ],
+      "webp": "assets/webp/balloon.webp",
+      "png": "assets/png/balloon.png"
+    },
+    {
+      "id": "gift",
+      "emoji": "🎁",
+      "label_ko": "선물",
+      "label_en": "Gift",
+      "category": "gesture",
+      "keywords": [
+        "선물",
+        "Gift"
+      ],
+      "webp": "assets/webp/gift.webp",
+      "png": "assets/png/gift.png"
+    },
+    {
+      "id": "cake",
+      "emoji": "🎂",
+      "label_ko": "케이크",
+      "label_en": "Cake",
+      "category": "gesture",
+      "keywords": [
+        "케이크",
+        "Cake",
+        "CakeSlice",
+        "Birthday"
+      ],
+      "webp": "assets/webp/cake.webp",
+      "png": "assets/png/cake.png"
+    },
+    {
+      "id": "crown",
+      "emoji": "👑",
+      "label_ko": "왕관",
+      "label_en": "Crown",
+      "category": "gesture",
+      "keywords": [
+        "왕관",
+        "Crown"
+      ],
+      "webp": "assets/webp/crown.webp",
+      "png": "assets/png/crown.png"
+    },
+    {
+      "id": "star",
+      "emoji": "⭐",
+      "label_ko": "별",
+      "label_en": "Star",
+      "category": "gesture",
+      "keywords": [
+        "별",
+        "Star"
+      ],
+      "webp": "assets/webp/star.webp",
+      "png": "assets/png/star.png"
+    },
+    {
+      "id": "sparkles-v2",
+      "emoji": "✨",
+      "label_ko": "반짝임",
+      "label_en": "Sparkles",
+      "category": "gesture",
+      "keywords": [
+        "반짝임",
+        "Sparkles",
+        "Sparkle"
+      ],
+      "webp": "assets/webp/sparkles-v2.webp",
+      "png": "assets/png/sparkles-v2.png"
+    },
+    {
+      "id": "rocket",
+      "emoji": "🚀",
+      "label_ko": "로켓",
+      "label_en": "Rocket",
+      "category": "life",
+      "keywords": [
+        "로켓",
+        "Rocket"
+      ],
+      "webp": "assets/webp/rocket.webp",
+      "png": "assets/png/rocket.png"
+    },
+    {
+      "id": "lightbulb",
+      "emoji": "💡",
+      "label_ko": "아이디어",
+      "label_en": "Lightbulb",
+      "category": "life",
+      "keywords": [
+        "아이디어",
+        "Lightbulb"
+      ],
+      "webp": "assets/webp/lightbulb.webp",
+      "png": "assets/png/lightbulb.png"
+    },
+    {
+      "id": "lightbulb-on",
+      "emoji": null,
+      "label_ko": "켜진 전구",
+      "label_en": "Light bulb on",
+      "category": "life",
+      "keywords": [
+        "켜진 전구",
+        "LightbulbOn"
+      ],
+      "webp": "assets/webp/lightbulb-on.webp",
+      "png": "assets/png/lightbulb-on.png"
+    },
+    {
+      "id": "wand",
+      "emoji": "🪄",
+      "label_ko": "마법 지팡이",
+      "label_en": "Wand",
+      "category": "life",
+      "keywords": [
+        "마법 지팡이",
+        "Wand2"
+      ],
+      "webp": "assets/webp/wand.webp",
+      "png": "assets/png/wand.png"
+    },
+    {
+      "id": "megaphone",
+      "emoji": "📣",
+      "label_ko": "확성기",
+      "label_en": "Megaphone",
+      "category": "life",
+      "keywords": [
+        "확성기",
+        "Megaphone"
+      ],
+      "webp": "assets/webp/megaphone.webp",
+      "png": "assets/png/megaphone.png"
+    },
+    {
+      "id": "microphone",
+      "emoji": "🎤",
+      "label_ko": "마이크",
+      "label_en": "Microphone",
+      "category": "life",
+      "keywords": [
+        "마이크",
+        "Mic"
+      ],
+      "webp": "assets/webp/microphone.webp",
+      "png": "assets/png/microphone.png"
+    },
+    {
+      "id": "music",
+      "emoji": "🎵",
+      "label_ko": "음악",
+      "label_en": "Music",
+      "category": "life",
+      "keywords": [
+        "음악",
+        "Music2"
+      ],
+      "webp": "assets/webp/music.webp",
+      "png": "assets/png/music.png"
+    },
+    {
+      "id": "calculator",
+      "emoji": null,
+      "label_ko": "계산기",
+      "label_en": "Calculator",
+      "category": "life",
+      "keywords": [
+        "계산기",
+        "Calculator"
+      ],
+      "webp": "assets/webp/calculator.webp",
+      "png": "assets/png/calculator.png"
+    },
+    {
+      "id": "key",
+      "emoji": "🔑",
+      "label_ko": "열쇠",
+      "label_en": "Key",
+      "category": "life",
+      "keywords": [
+        "열쇠",
+        "KeyRound"
+      ],
+      "webp": "assets/webp/key.webp",
+      "png": "assets/png/key.png"
+    },
+    {
+      "id": "package",
+      "emoji": "📦",
+      "label_ko": "상자",
+      "label_en": "Package",
+      "category": "life",
+      "keywords": [
+        "상자",
+        "Package"
+      ],
+      "webp": "assets/webp/package.webp",
+      "png": "assets/png/package.png"
+    },
+    {
+      "id": "album",
+      "emoji": null,
+      "label_ko": "앨범",
+      "label_en": "Album",
+      "category": "life",
+      "keywords": [
+        "앨범",
+        "Album"
+      ],
+      "webp": "assets/webp/album.webp",
+      "png": "assets/png/album.png"
+    },
+    {
+      "id": "notebook",
+      "emoji": "📓",
+      "label_ko": "노트",
+      "label_en": "Notebook",
+      "category": "life",
+      "keywords": [
+        "노트",
+        "Notebook",
+        "NotebookPen"
+      ],
+      "webp": "assets/webp/notebook.webp",
+      "png": "assets/png/notebook.png"
+    },
+    {
+      "id": "open-book",
+      "emoji": "📖",
+      "label_ko": "책",
+      "label_en": "Open book",
+      "category": "life",
+      "keywords": [
+        "책",
+        "BookOpen"
+      ],
+      "webp": "assets/webp/open-book.webp",
+      "png": "assets/png/open-book.png"
+    },
+    {
+      "id": "memo",
+      "emoji": "📝",
+      "label_ko": "메모",
+      "label_en": "Memo",
+      "category": "life",
+      "keywords": [
+        "메모",
+        "Memo"
+      ],
+      "webp": "assets/webp/memo.webp",
+      "png": "assets/png/memo.png"
+    },
+    {
+      "id": "target",
+      "emoji": "🎯",
+      "label_ko": "목표",
+      "label_en": "Target",
+      "category": "life",
+      "keywords": [
+        "목표",
+        "Target"
+      ],
+      "webp": "assets/webp/target.webp",
+      "png": "assets/png/target.png"
+    },
+    {
+      "id": "flag",
+      "emoji": "🚩",
+      "label_ko": "깃발",
+      "label_en": "Flag",
+      "category": "life",
+      "keywords": [
+        "깃발",
+        "Flag"
+      ],
+      "webp": "assets/webp/flag.webp",
+      "png": "assets/png/flag.png"
+    },
+    {
+      "id": "map",
+      "emoji": "🗺",
+      "label_ko": "지도",
+      "label_en": "Map",
+      "category": "life",
+      "keywords": [
+        "지도",
+        "Map"
+      ],
+      "webp": "assets/webp/map.webp",
+      "png": "assets/png/map.png"
+    },
+    {
+      "id": "globe",
+      "emoji": "🌐",
+      "label_ko": "세계",
+      "label_en": "Globe",
+      "category": "life",
+      "keywords": [
+        "세계",
+        "Globe"
+      ],
+      "webp": "assets/webp/globe.webp",
+      "png": "assets/png/globe.png"
+    },
+    {
+      "id": "compass",
+      "emoji": "🧭",
+      "label_ko": "나침반",
+      "label_en": "Compass",
+      "category": "life",
+      "keywords": [
+        "나침반",
+        "Compass"
+      ],
+      "webp": "assets/webp/compass.webp",
+      "png": "assets/png/compass.png"
+    },
+    {
+      "id": "landmark",
+      "emoji": "🏛",
+      "label_ko": "공공기관",
+      "label_en": "Landmark",
+      "category": "life",
+      "keywords": [
+        "공공기관",
+        "Landmark"
+      ],
+      "webp": "assets/webp/landmark.webp",
+      "png": "assets/png/landmark.png"
+    },
+    {
+      "id": "store",
+      "emoji": "🏪",
+      "label_ko": "스토어",
+      "label_en": "Store",
+      "category": "life",
+      "keywords": [
+        "스토어",
+        "Store",
+        "ShoppingBag",
+        "Storefront"
+      ],
+      "webp": "assets/webp/store.webp",
+      "png": "assets/png/store.png"
+    },
+    {
+      "id": "shopping-cart",
+      "emoji": "🛒",
+      "label_ko": "장바구니",
+      "label_en": "Shopping cart",
+      "category": "life",
+      "keywords": [
+        "장바구니",
+        "ShoppingCart"
+      ],
+      "webp": "assets/webp/shopping-cart.webp",
+      "png": "assets/png/shopping-cart.png"
+    },
+    {
+      "id": "wallet",
+      "emoji": "👛",
+      "label_ko": "지갑",
+      "label_en": "Wallet",
+      "category": "life",
+      "keywords": [
+        "지갑",
+        "Wallet"
+      ],
+      "webp": "assets/webp/wallet.webp",
+      "png": "assets/png/wallet.png"
+    },
+    {
+      "id": "credit-card",
+      "emoji": "💳",
+      "label_ko": "카드",
+      "label_en": "Credit card",
+      "category": "life",
+      "keywords": [
+        "카드",
+        "CreditCard"
+      ],
+      "webp": "assets/webp/credit-card.webp",
+      "png": "assets/png/credit-card.png"
+    },
+    {
+      "id": "coins",
+      "emoji": "🪙",
+      "label_ko": "동전",
+      "label_en": "Coins",
+      "category": "life",
+      "keywords": [
+        "동전",
+        "Coins",
+        "DollarSign"
+      ],
+      "webp": "assets/webp/coins.webp",
+      "png": "assets/png/coins.png"
+    },
+    {
+      "id": "piggy-bank",
+      "emoji": null,
+      "label_ko": "저금통",
+      "label_en": "Piggy bank",
+      "category": "life",
+      "keywords": [
+        "저금통",
+        "PiggyBank"
+      ],
+      "webp": "assets/webp/piggy-bank.webp",
+      "png": "assets/png/piggy-bank.png"
+    },
+    {
+      "id": "camera",
+      "emoji": "📷",
+      "label_ko": "카메라",
+      "label_en": "Camera",
+      "category": "life",
+      "keywords": [
+        "카메라",
+        "Camera",
+        "CameraIcon"
+      ],
+      "webp": "assets/webp/camera.webp",
+      "png": "assets/png/camera.png"
+    },
+    {
+      "id": "phone-receiver",
+      "emoji": "📞",
+      "label_ko": "전화",
+      "label_en": "Phone receiver",
+      "category": "life",
+      "keywords": [
+        "전화",
+        "Phone"
+      ],
+      "webp": "assets/webp/phone-receiver.webp",
+      "png": "assets/png/phone-receiver.png"
+    },
+    {
+      "id": "chat",
+      "emoji": "💬",
+      "label_ko": "메시지",
+      "label_en": "Chat",
+      "category": "life",
+      "keywords": [
+        "메시지",
+        "MessageCircle",
+        "MessageSquare"
+      ],
+      "webp": "assets/webp/chat.webp",
+      "png": "assets/png/chat.png"
+    },
+    {
+      "id": "stopwatch",
+      "emoji": "⏱",
+      "label_ko": "타이머",
+      "label_en": "Stopwatch",
+      "category": "life",
+      "keywords": [
+        "타이머",
+        "Timer"
+      ],
+      "webp": "assets/webp/stopwatch.webp",
+      "png": "assets/png/stopwatch.png"
+    },
+    {
+      "id": "ruler",
+      "emoji": "📏",
+      "label_ko": "길이",
+      "label_en": "Ruler",
+      "category": "life",
+      "keywords": [
+        "길이",
+        "Ruler"
+      ],
+      "webp": "assets/webp/ruler.webp",
+      "png": "assets/png/ruler.png"
+    },
+    {
+      "id": "shirt",
+      "emoji": "👕",
+      "label_ko": "옷",
+      "label_en": "Shirt",
+      "category": "life",
+      "keywords": [
+        "옷",
+        "Shirt"
+      ],
+      "webp": "assets/webp/shirt.webp",
+      "png": "assets/png/shirt.png"
+    },
+    {
+      "id": "water-glass",
+      "emoji": null,
+      "label_ko": "물컵",
+      "label_en": "Water glass",
+      "category": "life",
+      "keywords": [
+        "물컵",
+        "GlassWater"
+      ],
+      "webp": "assets/webp/water-glass.webp",
+      "png": "assets/png/water-glass.png"
+    },
+    {
+      "id": "spray",
+      "emoji": null,
+      "label_ko": "스프레이",
+      "label_en": "Spray",
+      "category": "life",
+      "keywords": [
+        "스프레이",
+        "SprayCan"
+      ],
+      "webp": "assets/webp/spray.webp",
+      "png": "assets/png/spray.png"
+    },
+    {
+      "id": "bug",
+      "emoji": "🐞",
+      "label_ko": "버그",
+      "label_en": "Bug",
+      "category": "life",
+      "keywords": [
+        "버그",
+        "Bug"
+      ],
+      "webp": "assets/webp/bug.webp",
+      "png": "assets/png/bug.png"
+    },
+    {
+      "id": "calendar-heart",
+      "emoji": null,
+      "label_ko": "기념일",
+      "label_en": "Calendar heart",
+      "category": "life",
+      "keywords": [
+        "기념일",
+        "CalendarHeart"
+      ],
+      "webp": "assets/webp/calendar-heart.webp",
+      "png": "assets/png/calendar-heart.png"
+    },
+    {
+      "id": "sun",
+      "emoji": "☀",
+      "label_ko": "해",
+      "label_en": "Sun",
+      "category": "nature",
+      "keywords": [
+        "해",
+        "Sun",
+        "SunMedium"
+      ],
+      "webp": "assets/webp/sun.webp",
+      "png": "assets/png/sun.png"
+    },
+    {
+      "id": "moon",
+      "emoji": "🌙",
+      "label_ko": "달",
+      "label_en": "Moon",
+      "category": "nature",
+      "keywords": [
+        "수면",
+        "달",
+        "Moon",
+        "MoonStar"
+      ],
+      "webp": "assets/webp/moon.webp",
+      "png": "assets/png/moon.png"
+    },
+    {
+      "id": "cloud",
+      "emoji": "☁",
+      "label_ko": "구름",
+      "label_en": "Cloud",
+      "category": "nature",
+      "keywords": [
+        "구름",
+        "Cloud",
+        "CloudUpload",
+        "CloudDownload"
+      ],
+      "webp": "assets/webp/cloud.webp",
+      "png": "assets/png/cloud.png"
+    },
+    {
+      "id": "partly-cloudy",
+      "emoji": "⛅",
+      "label_ko": "구름 조금",
+      "label_en": "Partly cloudy",
+      "category": "nature",
+      "keywords": [
+        "구름 조금",
+        "CloudSun"
+      ],
+      "webp": "assets/webp/partly-cloudy.webp",
+      "png": "assets/png/partly-cloudy.png"
+    },
+    {
+      "id": "rainbow",
+      "emoji": "🌈",
+      "label_ko": "무지개",
+      "label_en": "Rainbow",
+      "category": "nature",
+      "keywords": [
+        "무지개",
+        "RainbowEmoji"
+      ],
+      "webp": "assets/webp/rainbow.webp",
+      "png": "assets/png/rainbow.png"
+    },
+    {
+      "id": "droplet",
+      "emoji": "💧",
+      "label_ko": "물방울",
+      "label_en": "Droplet",
+      "category": "nature",
+      "keywords": [
+        "물방울",
+        "Droplet",
+        "Droplets"
+      ],
+      "webp": "assets/webp/droplet.webp",
+      "png": "assets/png/droplet.png"
+    },
+    {
+      "id": "waves",
+      "emoji": "🌊",
+      "label_ko": "파도",
+      "label_en": "Waves",
+      "category": "nature",
+      "keywords": [
+        "파도",
+        "Waves"
+      ],
+      "webp": "assets/webp/waves.webp",
+      "png": "assets/png/waves.png"
+    },
+    {
+      "id": "sunrise",
+      "emoji": "🌅",
+      "label_ko": "일출",
+      "label_en": "Sunrise",
+      "category": "nature",
+      "keywords": [
+        "일출",
+        "Sunrise"
+      ],
+      "webp": "assets/webp/sunrise.webp",
+      "png": "assets/png/sunrise.png"
+    },
+    {
+      "id": "sprout",
+      "emoji": "🌱",
+      "label_ko": "새싹",
+      "label_en": "Sprout",
+      "category": "nature",
+      "keywords": [
+        "새싹",
+        "Sprout"
+      ],
+      "webp": "assets/webp/sprout.webp",
+      "png": "assets/png/sprout.png"
+    },
+    {
+      "id": "leaf",
+      "emoji": "🍃",
+      "label_ko": "잎",
+      "label_en": "Leaf",
+      "category": "nature",
+      "keywords": [
+        "잎",
+        "Leaf"
+      ],
+      "webp": "assets/webp/leaf.webp",
+      "png": "assets/png/leaf.png"
+    },
+    {
+      "id": "flower",
+      "emoji": "🌷",
+      "label_ko": "꽃",
+      "label_en": "Flower",
+      "category": "nature",
+      "keywords": [
+        "꽃",
+        "Flower",
+        "Flower2",
+        "Tulip"
+      ],
+      "webp": "assets/webp/flower.webp",
+      "png": "assets/png/flower.png"
+    },
+    {
+      "id": "cherry-blossom",
+      "emoji": "🌸",
+      "label_ko": "벚꽃",
+      "label_en": "Cherry blossom",
+      "category": "nature",
+      "keywords": [
+        "벚꽃",
+        "CherryBlossomEmoji"
+      ],
+      "webp": "assets/webp/cherry-blossom.webp",
+      "png": "assets/png/cherry-blossom.png"
+    },
+    {
+      "id": "clover",
+      "emoji": "🍀",
+      "label_ko": "행운",
+      "label_en": "Clover",
+      "category": "nature",
+      "keywords": [
+        "행운",
+        "Clover"
+      ],
+      "webp": "assets/webp/clover.webp",
+      "png": "assets/png/clover.png"
+    },
+    {
+      "id": "flame-emoji",
+      "emoji": "🔥",
+      "label_ko": "불꽃",
+      "label_en": "Flame",
+      "category": "nature",
+      "keywords": [
+        "불꽃",
+        "FlameEmoji"
+      ],
+      "webp": "assets/webp/flame-emoji.webp",
+      "png": "assets/png/flame-emoji.png"
+    }
+  ]
+}

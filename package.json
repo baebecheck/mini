@@ -1,0 +1,56 @@
+{
+  "name": "@baebecheck/clay-emoji",
+  "version": "1.0.0",
+  "description": "Baebecheck Clay Emoji Lite: 168 free 3D clay emojis & UI icons for mini apps, web apps and Notion (commercial use with credit)",
+  "license": "SEE LICENSE IN LICENSE.md",
+  "homepage": "https://vibes.baebecheck.com/emoji",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/baebecheck/vibes.git"
+  },
+  "bugs": "https://github.com/baebecheck/vibes/issues",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./react": {
+      "types": "./dist/react.d.ts",
+      "default": "./dist/react.js"
+    },
+    "./manifest.json": "./manifest.json",
+    "./llms.txt": "./llms.txt",
+    "./assets/*": "./assets/*"
+  },
+  "files": [
+    "dist",
+    "assets",
+    "manifest.json",
+    "llms.txt",
+    "LICENSE.md",
+    "README.md",
+    "preview.png"
+  ],
+  "sideEffects": false,
+  "peerDependencies": {
+    "react": ">=17"
+  },
+  "peerDependenciesMeta": {
+    "react": {
+      "optional": true
+    }
+  },
+  "keywords": [
+    "emoji",
+    "icons",
+    "clay",
+    "3d",
+    "mini-app",
+    "korean",
+    "notion",
+    "react"
+  ]
+}
