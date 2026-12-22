@@ -1,7 +1,7 @@
 {
   "name": "@baebecheck/clay-emoji",
-  "version": "1.0.0",
-  "baseUrl": "https://vibes.baebecheck.com/assets",
+  "version": "1.0.1",
+  "baseUrl": "https://mini.baebecheck.com/assets",
   "license": "Baebecheck Clay Emoji Lite License v1.1",
   "count": 168,
   "categories": [

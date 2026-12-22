@@ -1,14 +1,14 @@
 {
   "name": "@baebecheck/clay-emoji",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Baebecheck Clay Emoji Lite: 168 free 3D clay emojis & UI icons for mini apps, web apps and Notion (commercial use with credit)",
   "license": "SEE LICENSE IN LICENSE.md",
-  "homepage": "https://vibes.baebecheck.com/emoji",
+  "homepage": "https://mini.baebecheck.com/emoji",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/baebecheck/vibes.git"
+    "url": "git+https://github.com/baebecheck/mini.git"
   },
-  "bugs": "https://github.com/baebecheck/vibes/issues",
+  "bugs": "https://github.com/baebecheck/mini/issues",
   "type": "module",
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",

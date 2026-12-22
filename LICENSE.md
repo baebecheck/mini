@@ -1,7 +1,7 @@
 # Baebecheck Clay Emoji Lite License v1.1 (2026-12-22)
 
 Copyright (c) 2026 베비체크 (Baebecheck) — https://baebecheck.com
-이모지 목록 · 받기: https://vibes.baebecheck.com/emoji
+이모지 목록 · 받기: https://mini.baebecheck.com/emoji
 
 ## 한국어
 

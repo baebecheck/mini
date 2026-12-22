@@ -1,8 +1,8 @@
 <p align="center">
-  <a href="https://baebecheck.com?utm_source=github&utm_medium=readme&utm_campaign=vibes"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/baebecheck/vibes/main/brand/baebecheck-lockup-white.png"><img src="https://raw.githubusercontent.com/baebecheck/vibes/main/brand/baebecheck-lockup-primary.png" width="280" alt="베비체크"></picture></a>
+  <a href="https://baebecheck.com?utm_source=github&utm_medium=readme&utm_campaign=mini"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/baebecheck/mini/main/brand/baebecheck-lockup-white.png"><img src="https://raw.githubusercontent.com/baebecheck/mini/main/brand/baebecheck-lockup-primary.png" width="280" alt="베비체크"></picture></a>
 </p>
 
-<h1 align="center">Vibes</h1>
+<h1 align="center">베비체크 미니</h1>
 
 <p align="center">
 바이브코딩 · 미니앱 · 토이 프로젝트를 위한 베비체크 리소스<br>
@@ -10,10 +10,10 @@
 </p>
 
 <p align="center">
-<a href="https://vibes.baebecheck.com?utm_source=github&utm_medium=readme&utm_campaign=vibes"><b>vibes.baebecheck.com</b></a> ·
-<a href="https://vibes.baebecheck.com/emoji/?utm_source=github&utm_medium=readme&utm_campaign=vibes">클레이 이모지</a> ·
-<a href="https://vibes.baebecheck.com/design/?utm_source=github&utm_medium=readme&utm_campaign=vibes">디자인 시스템 (준비 중)</a> ·
-<a href="https://vibes.baebecheck.com/emoji/llms.txt">llms.txt</a>
+<a href="https://mini.baebecheck.com?utm_source=github&utm_medium=readme&utm_campaign=mini"><b>mini.baebecheck.com</b></a> ·
+<a href="https://mini.baebecheck.com/emoji/?utm_source=github&utm_medium=readme&utm_campaign=mini">클레이 이모지</a> ·
+<a href="https://mini.baebecheck.com/design/?utm_source=github&utm_medium=readme&utm_campaign=mini">디자인 시스템</a> ·
+<a href="https://mini.baebecheck.com/emoji/llms.txt">llms.txt</a>
 </p>
 
 <p align="center"><img src="preview.png" alt="Baebecheck Clay Emoji Lite: 3D clay emojis and UI icons" width="100%"></p>
@@ -21,46 +21,46 @@
 | 리소스 | 어디에 | 상태 |
 |---|---|---|
 | **클레이 이모지 Lite** — 3D 클레이 이모지 · UI 아이콘 168종 | 이 저장소 루트 · npm `@baebecheck/clay-emoji` | 공개 · 상업 사용 가능(출처 필수) |
-| **디자인 시스템 Lite** — 베비체크 색 · 글꼴 · 기본 컴포넌트 | `design/` (예정) | 준비 중 |
+| **디자인 시스템 Lite** — 베비체크 색 · 글자 · 기본 컴포넌트 (CSS) | [baebecheck/design-system-lite](https://github.com/baebecheck/design-system-lite) | 공개 · 상업 사용 가능(출처 필수) |
 
 ---
 
 ## 클레이 이모지 Lite
 
-미니앱 · 웹 · 노션 · 인스타를 위한 **무료 3D 클레이 이모지 168종** · <a href="https://vibes.baebecheck.com/emoji/?utm_source=github&utm_medium=readme&utm_campaign=vibes">미리보기 · 복사 · ZIP</a> · <a href="LICENSE.md">라이선스</a> · <a href="#전체-목록">전체 목록</a>
+미니앱 · 웹 · 노션 · 인스타를 위한 **무료 3D 클레이 이모지 168종** · <a href="https://mini.baebecheck.com/emoji/?utm_source=github&utm_medium=readme&utm_campaign=mini">미리보기 · 복사 · ZIP</a> · <a href="LICENSE.md">라이선스</a> · <a href="#전체-목록">전체 목록</a>
 
 - **168종** — UI 아이콘 90 · 감정 · 표정 14 · 손짓 · 축하 14 · 생활 · 도구 36 · 날씨 · 자연 14
 - **투명 배경** — WebP 192px (가볍게, 앱 · 웹용) · PNG 256px (노션 · 인스타 · 디자인 툴용)
 - **상업 사용 가능** — 출처 한 줄만 남겨 주세요 ([라이선스](#라이선스))
-- **설치 없이 URL 로** 바로 쓰고, AI 코딩 도구용 [llms.txt](https://vibes.baebecheck.com/emoji/llms.txt) 와 한 줄 프롬프트도 있어요
+- **설치 없이 URL 로** 바로 쓰고, AI 코딩 도구용 [llms.txt](https://mini.baebecheck.com/emoji/llms.txt) 와 한 줄 프롬프트도 있어요
 
 ## 바로 쓰기
 
 이미지 주소만 넣으면 돼요. `{id}` 는 [전체 목록](#전체-목록)의 이름이에요.
 
 ```
-https://vibes.baebecheck.com/assets/webp/{id}.webp   # 192px WebP
-https://vibes.baebecheck.com/assets/png/{id}.png     # 256px 투명 PNG
+https://mini.baebecheck.com/assets/webp/{id}.webp   # 192px WebP
+https://mini.baebecheck.com/assets/png/{id}.png     # 256px 투명 PNG
 ```
 
 ```html
-<img src="https://vibes.baebecheck.com/assets/webp/rocket.webp" width="24" height="24" alt="" />
+<img src="https://mini.baebecheck.com/assets/webp/rocket.webp" width="24" height="24" alt="" />
 ```
 
 ```md
-![로켓](https://vibes.baebecheck.com/assets/webp/rocket.webp)
+![로켓](https://mini.baebecheck.com/assets/webp/rocket.webp)
 ```
 
 ```html
 <!-- Tailwind: 글자 옆 아이콘 -->
-<img src="https://vibes.baebecheck.com/assets/webp/check-mark.webp" class="inline-block size-5 align-[-0.15em]" alt="" />
+<img src="https://mini.baebecheck.com/assets/webp/check-mark.webp" class="inline-block size-5 align-[-0.15em]" alt="" />
 ```
 
-인스타 · 노션 · 블로그에는 [사이트](https://vibes.baebecheck.com/emoji/?utm_source=github&utm_medium=readme&utm_campaign=vibes)에서 카드를 눌러 **투명 PNG 를 바로 복사**해 붙여 넣으면 돼요.
+인스타 · 노션 · 블로그에는 [사이트](https://mini.baebecheck.com/emoji/?utm_source=github&utm_medium=readme&utm_campaign=mini)에서 카드를 눌러 **투명 PNG 를 바로 복사**해 붙여 넣으면 돼요.
 
 ## 파일로 받기
 
-- **ZIP**: [전체](https://vibes.baebecheck.com/zip/baebecheck-clay-emoji-lite-all.zip) · [WebP만](https://vibes.baebecheck.com/zip/baebecheck-clay-emoji-lite-webp.zip) · [PNG만](https://vibes.baebecheck.com/zip/baebecheck-clay-emoji-lite-png.zip)
+- **ZIP**: [전체](https://mini.baebecheck.com/zip/baebecheck-clay-emoji-lite-all.zip) · [WebP만](https://mini.baebecheck.com/zip/baebecheck-clay-emoji-lite-webp.zip) · [PNG만](https://mini.baebecheck.com/zip/baebecheck-clay-emoji-lite-png.zip)
 - **이 저장소**: `assets/webp/` · `assets/png/` 를 그대로 복사해 직접 호스팅해도 돼요
 - **npm**:
 
@@ -73,7 +73,7 @@ import { getEmojiUrl, mapUnicodeToId, EMOJI_IDS, ATTRIBUTION } from '@baebecheck
 import { ClayEmoji } from '@baebecheck/clay-emoji/react'; // 의존성 없음 (react 는 peer)
 
 <ClayEmoji name="rocket" size={24} />;
-getEmojiUrl('heart', { format: 'png' });         // https://vibes.baebecheck.com/assets/png/heart.png
+getEmojiUrl('heart', { format: 'png' });         // https://mini.baebecheck.com/assets/png/heart.png
 getEmojiUrl('heart', { baseUrl: '/emoji' });      // 직접 호스팅할 때
 mapUnicodeToId('🚀');                             // 'rocket'
 ```
@@ -86,7 +86,7 @@ Cursor · Claude Code · Lovable · v0 같은 도구에 이 한 줄을 붙여 �
 
 ```text
 이 프로젝트의 시스템 이모지와 기본 아이콘을 베비체크 클레이 이모지 Lite로 교체해줘.
-방법은 https://vibes.baebecheck.com/emoji/llms.txt 를 따라줘.
+방법은 https://mini.baebecheck.com/emoji/llms.txt 를 따라줘.
 ```
 
 ## 라이선스
@@ -102,11 +102,11 @@ Cursor · Claude Code · Lovable · v0 같은 도구에 이 한 줄을 붙여 �
 출처 표기 (복사해서 쓰세요):
 
 ```html
-이모지 제공: <a href="https://baebecheck.com/?utm_source=clay_emoji&utm_medium=attribution&utm_campaign=vibes">베비체크</a>
+이모지 제공: <a href="https://baebecheck.com/?utm_source=clay_emoji&utm_medium=attribution&utm_campaign=mini">베비체크</a>
 ```
 
 ```md
-이모지 제공: [베비체크](https://baebecheck.com/?utm_source=clay_emoji&utm_medium=attribution&utm_campaign=vibes) · 문의 support@baebecheck.com
+이모지 제공: [베비체크](https://baebecheck.com/?utm_source=clay_emoji&utm_medium=attribution&utm_campaign=mini) · 문의 support@baebecheck.com
 ```
 
 > 출처 표기는 라이선스 조건이에요. 지우거나 가리면 라이선스 위반이 되어 사용을 멈춰 달라고 요청드릴 수 있어요. 궁금한 점은 support@baebecheck.com
@@ -174,12 +174,12 @@ Cursor · Claude Code · Lovable · v0 같은 도구에 이 한 줄을 붙여 �
 
 ## English
 
-**Baebecheck Vibes** collects Baebecheck resources for vibe coding. **Clay Emoji Lite** (this repo root) is a set of 168 3D clay-style emojis and UI icons (UI icons 90, Faces & hearts 14, Hands & party 14, Everyday things 36, Weather & nature 14), made by [Baebecheck](https://baebecheck.com?utm_source=github&utm_medium=readme&utm_campaign=vibes), a Korean pregnancy and parenting app. Each one is a transparent WebP (192px) and PNG (256px).
+**Baebecheck Mini** collects Baebecheck resources for vibe coding. **Clay Emoji Lite** (this repo root) is a set of 168 3D clay-style emojis and UI icons (UI icons 90, Faces & hearts 14, Hands & party 14, Everyday things 36, Weather & nature 14), made by [Baebecheck](https://baebecheck.com?utm_source=github&utm_medium=readme&utm_campaign=mini), a Korean pregnancy and parenting app. Each one is a transparent WebP (192px) and PNG (256px).
 
 **Use without installing**
 
 ```html
-<img src="https://vibes.baebecheck.com/assets/webp/rocket.webp" width="24" height="24" alt="" />
+<img src="https://mini.baebecheck.com/assets/webp/rocket.webp" width="24" height="24" alt="" />
 ```
 
 **npm** — `npm i @baebecheck/clay-emoji`, then `import { ClayEmoji } from '@baebecheck/clay-emoji/react'`.
@@ -188,13 +188,13 @@ Cursor · Claude Code · Lovable · v0 같은 도구에 이 한 줄을 붙여 �
 
 ```text
 Replace this project's system emojis and generic icons with Baebecheck Clay Emoji Lite.
-Follow https://vibes.baebecheck.com/emoji/llms.txt.
+Follow https://mini.baebecheck.com/emoji/llms.txt.
 ```
 
 **License** — free for personal and commercial websites, apps, mini apps and social content, **with one attribution line**:
 
 ```md
-Clay emojis by [Baebecheck](https://baebecheck.com/?utm_source=clay_emoji&utm_medium=attribution&utm_campaign=vibes) · support@baebecheck.com
+Clay emojis by [Baebecheck](https://baebecheck.com/?utm_source=clay_emoji&utm_medium=attribution&utm_campaign=mini) · support@baebecheck.com
 ```
 
 Removing or hiding the credit breaks the license. Questions: support@baebecheck.com
@@ -203,4 +203,4 @@ Allowed everywhere, including pregnancy, parenting and baby-food products — as
 
 ---
 
-<p align="center"><a href="https://baebecheck.com?utm_source=github&utm_medium=readme&utm_campaign=vibes"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/baebecheck/vibes/main/brand/baebecheck-lockup-white.png"><img src="https://raw.githubusercontent.com/baebecheck/vibes/main/brand/baebecheck-lockup-primary.png" width="160" alt="베비체크"></picture></a><br><sub>Made by <a href="https://baebecheck.com?utm_source=github&utm_medium=readme&utm_campaign=vibes">베비체크 Baebecheck</a> · 우리 아이와 함께 자라는 앱 · Issues and requests welcome at <a href="https://github.com/baebecheck/vibes/issues">GitHub Issues</a></sub></p>
+<p align="center"><a href="https://baebecheck.com?utm_source=github&utm_medium=readme&utm_campaign=mini"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/baebecheck/mini/main/brand/baebecheck-lockup-white.png"><img src="https://raw.githubusercontent.com/baebecheck/mini/main/brand/baebecheck-lockup-primary.png" width="160" alt="베비체크"></picture></a><br><sub>Made by <a href="https://baebecheck.com?utm_source=github&utm_medium=readme&utm_campaign=mini">베비체크 Baebecheck</a> · 우리 아이와 함께 자라는 앱 · Issues and requests welcome at <a href="https://github.com/baebecheck/mini/issues">GitHub Issues</a></sub></p>
