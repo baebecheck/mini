@@ -28,8 +28,8 @@ Any project that uses these emojis must show this credit in its footer (every pa
 URL pattern: https://vibes.baebecheck.com/assets/webp/{id}.webp  (PNG: https://vibes.baebecheck.com/assets/png/{id}.png)
 Example: <img src="https://vibes.baebecheck.com/assets/webp/rocket.webp" width="24" height="24" alt="" />
 
-## npm (from GitHub)
-npm i github:baebecheck/vibes
+## npm
+npm i @baebecheck/clay-emoji
 ```js
 import { getEmojiUrl, mapUnicodeToId } from '@baebecheck/clay-emoji';
 import { ClayEmoji } from '@baebecheck/clay-emoji/react';

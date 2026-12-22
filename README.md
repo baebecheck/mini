@@ -62,10 +62,10 @@ https://vibes.baebecheck.com/assets/png/{id}.png     # 256px 투명 PNG
 
 - **ZIP**: [전체](https://vibes.baebecheck.com/zip/baebecheck-clay-emoji-lite-all.zip) · [WebP만](https://vibes.baebecheck.com/zip/baebecheck-clay-emoji-lite-webp.zip) · [PNG만](https://vibes.baebecheck.com/zip/baebecheck-clay-emoji-lite-png.zip)
 - **이 저장소**: `assets/webp/` · `assets/png/` 를 그대로 복사해 직접 호스팅해도 돼요
-- **npm (GitHub 에서)**:
+- **npm**:
 
 ```sh
-npm i github:baebecheck/vibes
+npm i @baebecheck/clay-emoji
 ```
 
 ```jsx
@@ -182,7 +182,7 @@ Cursor · Claude Code · Lovable · v0 같은 도구에 이 한 줄을 붙여 �
 <img src="https://vibes.baebecheck.com/assets/webp/rocket.webp" width="24" height="24" alt="" />
 ```
 
-**npm (from GitHub)** — `npm i github:baebecheck/vibes`, then `import { ClayEmoji } from '@baebecheck/clay-emoji/react'`.
+**npm** — `npm i @baebecheck/clay-emoji`, then `import { ClayEmoji } from '@baebecheck/clay-emoji/react'`.
 
 **With AI coding tools**
 
